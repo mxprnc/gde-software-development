@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["status", "summary", "error_message", "blocked_reason", "ac_passed"],
+  "properties": {
+    "status": {"type":"string", "enum":["completed","error","blocked"]},
+    "summary": {"type":["string","null"]},
+    "error_message": {"type":["string","null"]},
+    "blocked_reason": {"type":["string","null"]},
+    "ac_passed": {"type":"boolean"}
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["status", "recap"],
+  "properties": {
+    "status": {"type": "string", "enum": ["completed", "adjust", "replan", "blocked", "error"]},
+    "recap": {"type": "string"}
+  }
+}
